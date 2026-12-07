@@ -1,0 +1,17 @@
+# Local helper files
+check.md
+
+# Gradle
+.gradle/
+build/
+gradle/gradle-daemon-jvm.properties
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
